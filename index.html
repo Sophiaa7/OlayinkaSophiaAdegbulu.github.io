@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olayinka Sophia Adegbulu | Network Engineer & Data Analyst</title>
+    <style>
+        :root {
+            --navy: #1F4E79;
+            --teal: #2E8B8B;
+            --gray: #F4F7FA;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: var(--gray);
+        }
+        header {
+            background: linear-gradient(135deg, var(--navy), #0F2C4A);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 1rem 0;
+        }
+        nav a {
+            margin: 0 1.5rem;
+            text-decoration: none;
+            color: var(--navy);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: var(--teal); }
+        section { padding: 5rem 0; }
+        h1, h2 { color: var(--navy); }
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .project-card:hover { transform: translateY(-8px); }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--teal);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #1F6B6B;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Olayinka Sophia Adegbulu</h1>
+            <p style="font-size: 1.4rem; margin: 1rem 0;">Network Engineer &amp; Aspiring Data Analyst</p>
+            <p>yinkaadegbulu@gmail.com | +234 816 763 3953</p>
+            <a href="Olayinka_Adegbulu_Resume.docx" class="btn" style="background:#fff; color:var(--navy);">Download Resume</a>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about" style="background:white;">
+        <div class="container">
+            <h2>About Me</h2>
+            <p style="font-size:1.1rem; max-width:800px;">
+                A highly motivated final-year Computer Engineering student at Ahmadu Bello University with hands-on experience in software development, AI, networking, and data analysis. 
+                Passionate about building innovative solutions and eager to contribute to technology roles.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" style="background:#f8f9fa;">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="project-card">
+                    <h3>Technical</h3>
+                    <p>Python, Java, Flutter, React.js, HTML/CSS, JavaScript, Cisco Packet Tracer, OpenCV, Git</p>
+                </div>
+                <div class="project-card">
+                    <h3>Networking &amp; IoT</h3>
+                    <p>TCP/IP, VLANs, OSPF, NAT, Raspberry Pi, Sensors, Embedded Systems</p>
+                </div>
+                <div class="project-card">
+                    <h3>Data &amp; AI</h3>
+                    <p>Data Analysis, Excel, Machine Learning Basics, Face Recognition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            
+            <div class="project-card">
+                <h3>Smart Attendance System with Face Recognition</h3>
+                <p><strong>Technologies:</strong> Python, OpenCV, Machine Learning</p>
+                <p>Automated attendance using facial recognition to improve accuracy and efficiency.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>VacAI - Vacation Planning Mobile App</h3>
+                <p><strong>Technologies:</strong> Flutter, Dart</p>
+                <p>Intuitive mobile application for trip planning, budgeting, and itinerary management.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>CardioPal Healthcare Web App</h3>
+                <p><strong>Technologies:</strong> React.js, Tailwind CSS</p>
+                <p>Responsive web platform for cardiovascular health monitoring.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Smart Water Level Monitoring System</h3>
+                <p><strong>Technologies:</strong> Raspberry Pi Pico, IoT</p>
+                <p>Automated sensor-based water management system.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Campus Network Design</h3>
+                <p><strong>Technologies:</strong> Cisco Packet Tracer</p>
+                <p>Simulated secure multi-department campus network infrastructure.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" style="background:white;">
+        <div class="container">
+            <h2>Certifications</h2>
+            <div class="cert-grid">
+                <div class="project-card">AI for Science (IIOE)</div>
+                <div class="project-card">AI, Gender, and Public Policies (IIOE)</div>
+                <div class="project-card">Everything Grows: Agriculture and Genomics (IIOE)</div>
+                <div class="project-card">Life Science Frontiers (IIOE)</div>
+                <div class="project-card">The Storage Crisis in the Era of Big Data (IIOE)</div>
+                <div class="project-card">Data Analyst Bootcamp 2026</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background:#f8f9fa;">
+        <div class="container" style="text-align:center;">
+            <h2>Get In Touch</h2>
+            <p>I'm open to internship and entry-level opportunities in Software Engineering, Networking, and AI.</p>
+            <a href="mailto:yinkaadegbulu@gmail.com" class="btn">Email Me</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Olayinka Sophia Adegbulu. Built with passion for technology.</p>
+        </div>
+    </footer>
+</body>
+</html>
